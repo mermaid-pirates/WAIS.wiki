@@ -11,7 +11,7 @@
 
 <br>
 
-[홈페이지 바로가기](https://wais.gq) | [아키텍처]()
+[홈페이지 바로가기](https://wais.gq) | [아키텍처](https://github.com/mermaid-pirates/WAIS/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 ---
 
@@ -21,17 +21,17 @@
 - 웹 접근성을 개선해줄 수 있는 기능들을 제공합니다.
 <br>
 
-> 🌙 [다크 모드]()  
+> 🌙 [다크 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)  
 > 
-> 👁 [색맹 모드]()  
+> 👁 [색약 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%83%89%EC%95%BD-%EB%AA%A8%EB%93%9C)  
 > 
-> 🔲 [고대비 모드]()  
+> 🔲 [고대비 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EA%B3%A0%EB%8C%80%EB%B9%84-%EB%AA%A8%EB%93%9C)  
 > 
-> 🔍 [글자 크기]()  
+> 🔍 [글자 크기](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EA%B8%80%EC%9E%90-%ED%81%AC%EA%B8%B0)  
 > 
-> 👉 [마우스 위치 표시]()  
+> 👉 [마우스 위치 표시](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EC%9C%84%EC%B9%98-%ED%91%9C%EC%8B%9C)  
 > 
-> 🖼 [이미지 alt 생성]()  
+> 🖼 [이미지 alt 생성](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B8%B0%EB%8A%A5-%7C-%EC%9D%B4%EB%AF%B8%EC%A7%80-alt-%EC%84%A4%EC%A0%95)  
 
 ---
 
@@ -41,9 +41,9 @@
 - 사용자가 편하게 사용할 수 있는 UI로 기능을 제공합니다.
 <br>
 
-> 🌐 [URL 입력하기]()
+> 🌐 [URL 입력하기](https://github.com/mermaid-pirates/WAIS/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-URL-%EC%9E%85%EB%A0%A5%ED%95%98%EA%B8%B0)
 > 
-> 👓 [기능 사용하기]()
+> 👓 [기능 사용하기](https://github.com/mermaid-pirates/WAIS/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ---
 
@@ -53,17 +53,17 @@
 - 개발에 도움을 주고자 하는 경우 참고할 수 있습니다. 
 <br>
 
-> 🛠 [다크 모드]()
+> 🛠 [다크 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 > 
-> 🛠 [색맹 모드]()
+> 🛠 [색약 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%83%89%EC%95%BD-%EB%AA%A8%EB%93%9C)
 > 
-> 🛠 [고대비 모드]()
+> 🛠 [고대비 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 > 
-> 🛠 [글자 크기]()
+> 🛠 [글자 크기](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EA%B8%80%EC%9E%90-%ED%81%AC%EA%B8%B0)
 > 
-> 🛠 [마우스 위치 표시]()
+> 🛠 [마우스 위치 표시](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EC%9C%84%EC%B9%98-%ED%91%9C%EC%8B%9C)
 >
-> 🛠 [스크린 리더기를 위한 이미지 alt 생성]()
+> 🛠 [이미지 alt 생성](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%9D%B4%EB%AF%B8%EC%A7%80-alt-%EC%84%A4%EC%A0%95)
 
 ---
 
