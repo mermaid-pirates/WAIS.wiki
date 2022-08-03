@@ -1,7 +1,70 @@
-# <img src="https://user-images.githubusercontent.com/57888020/179347320-0a4cd097-31f0-4460-92c0-29d7d566976c.png" width="3%" height="3%" > 𝑾𝑨𝑰𝑺
+# <img src="https://user-images.githubusercontent.com/57888020/179347320-0a4cd097-31f0-4460-92c0-29d7d566976c.png" width="3%" height="3%" > 𝑾𝑨𝑰𝑺 Wiki
 
-> WAIS(Web Accessibility Improvment Service)는 모든 사람이 공평하게 웹을 이용할 수 있도록 돕는, 저시력 시각 장애인을 위한 웹 접근성 개선 서비스입니다.
+### 01 소개
 
-[API 명세서](https://github.com/mermaid-pirates/WAIS/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+> 웹 페이지를 동등하게 바라보는 안경 👓, WAIS(Web Accessibility Improvement Service)
 
-[회의록](회의록)
+<br>
+
+모든 사람이 공평하게 웹을 이용할 수 있도록 돕는,  
+저시력 시각 장애인을 위한 웹 접근성 개선 서비스입니다.
+
+<br>
+
+[홈페이지 바로가기](https://wais.gq) | [아키텍처]()
+
+---
+
+### 02 기능  
+<br>
+
+- 웹 접근성을 개선해줄 수 있는 기능들을 제공합니다.
+<br>
+
+> 🌙 [다크 모드]()  
+> 
+> 👁 [색맹 모드]()  
+> 
+> 🔲 [고대비 모드]()  
+> 
+> 🔍 [글자 크기]()  
+> 
+> 👉 [마우스 위치 표시]()  
+> 
+> 🖼 [스크린 리더기를 위한 이미지 alt 생성]()  
+
+---
+
+### 03 사용자 메뉴얼
+<br>
+
+- 사용자가 편하게 사용할 수 있는 UI로 기능을 제공합니다.
+<br>
+
+> 🌐 [URL 입력하기]()
+> 
+> 👓 [기능 사용하기]()
+
+---
+
+### 04 개발자 메뉴얼
+<br>
+
+- 개발에 도움을 주고자 하는 경우 참고할 수 있습니다. 
+<br>
+
+> 🛠 [다크 모드]()
+> 
+> 🛠 [색맹 모드]()
+> 
+> 🛠 [고대비 모드]()
+> 
+> 🛠 [글자 크기]()
+> 
+> 🛠 [마우스 위치 표시]()
+>
+> 🛠 [스크린 리더기를 위한 이미지 alt 생성]()
+
+---
+
+[API 명세서](https://github.com/mermaid-pirates/WAIS/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C) | [회의록](회의록)
