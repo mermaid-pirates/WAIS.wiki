@@ -5,6 +5,5 @@
 
 ## 기능 사용 예시
 
-### 사용 전
-
-### 사용 후
+### 사용 예
+![image](https://user-images.githubusercontent.com/82192655/183410909-20d1e558-a46e-4e1f-a710-bdb68c2578c7.png)
