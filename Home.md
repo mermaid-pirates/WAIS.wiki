@@ -54,11 +54,13 @@ SaaS로, 별도의 설치 없이 웹 브라우저만으로 사용가능합니다
 - 개발에 도움을 주고자 하는 경우 참고할 수 있습니다. 
 <br>
 
-> 🛠 [다크 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
-> 
-> 🛠 [색약 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%83%89%EC%95%BD-%EB%AA%A8%EB%93%9C)
-> 
-> 🛠 [고대비 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
+> 🛠 [색상 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%83%89%EC%83%81%EB%AA%A8%EB%93%9C)
+>    >
+>    > 🛠 [다크 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
+>    >
+>    > 🛠 [색약 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%83%89%EC%95%BD-%EB%AA%A8%EB%93%9C)
+>    >
+>    > 🛠 [고대비 모드](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 > 
 > 🛠 [글자 크기](https://github.com/mermaid-pirates/WAIS/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EA%B8%80%EC%9E%90-%ED%81%AC%EA%B8%B0)
 > 
