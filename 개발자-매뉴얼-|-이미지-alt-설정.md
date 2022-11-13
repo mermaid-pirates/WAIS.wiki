@@ -1,6 +1,6 @@
 ### alt 태그 생성 ml
 ```javaScript
-// moilenet ml을 불러와서 사용
+// mobilenet ml을 불러와서 사용
 const ml = async (img) =>{
     model = await mobilenet.load();
     const predictions = await model.classify(img);
